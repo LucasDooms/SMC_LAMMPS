@@ -13,7 +13,7 @@ anyio==4.16.0
     #   watchfiles
 appnope==1.0.0 ; sys_platform == 'darwin'
     # via ipykernel
-argcomplete==3.8.0
+argcomplete==3.9.3
     # via smc-lammps
 argon2-cffi==25.1.0
     # via jupyter-server
@@ -23,7 +23,7 @@ arrow==1.4.0
     # via isoduration
 asttokens==3.0.2
     # via stack-data
-async-lru==2.4.0
+async-lru==2.5.0
     # via jupyterlab
 attrs==26.1.0
     # via
@@ -71,19 +71,19 @@ contourpy==1.4.0
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-debugpy==1.8.22
+debugpy==1.8.23
     # via ipykernel
 defusedxml==0.7.1
     # via nbconvert
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
-docutils==0.23.1
+docutils==0.23.2
     # via sphinx
 executing==2.3.0
     # via stack-data
 fastjsonschema==2.22.3
     # via nbformat
-filelock==4.3.2
+filelock==4.7.0
     # via
     #   python-discovery
     #   tox
@@ -101,13 +101,13 @@ httpcore==1.0.9
     # via httpx
 httpx==0.29.0
     # via jupyterlab
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   httpx
     #   jsonschema
     #   requests
-imagesize==2.0.1
+imagesize==2.0.2
     # via sphinx
 iniconfig==2.3.1
     # via pytest
@@ -119,13 +119,13 @@ ipython==9.19.1
     #   ipykernel
     #   ipympl
     #   ipywidgets
-ipython-pygments-lexers==1.1.1
+ipython-pygments-lexers==1.2.0
     # via ipython
 ipywidgets==8.1.9
     # via ipympl
 isoduration==20.11.0
     # via jsonschema
-jedi==0.20.1
+jedi==0.20.2
     # via ipython
 jinja2==3.1.6
     # via
@@ -134,9 +134,9 @@ jinja2==3.1.6
     #   jupyterlab-server
     #   nbconvert
     #   sphinx
-json5==0.17.3
+json5==0.18.0
     # via jupyterlab-server
-jsonpointer==3.12
+jsonpointer==3.13
     # via jsonschema
 jsonschema==4.26.0
     # via
@@ -145,7 +145,7 @@ jsonschema==4.26.0
     #   nbformat
 jsonschema-specifications==2025.9.1
     # via jsonschema
-jupyter-builder==1.3.1
+jupyter-builder==1.4.0
     # via
     #   jupyterlab
     #   notebook
@@ -168,7 +168,7 @@ jupyter-events==0.12.1
     # via jupyter-server
 jupyter-lsp==2.3.1
     # via jupyterlab
-jupyter-server==2.21.1
+jupyter-server==2.21.3
     # via
     #   jupyter-lsp
     #   jupyterlab
@@ -177,11 +177,11 @@ jupyter-server==2.21.1
     #   notebook-shim
 jupyter-server-terminals==0.5.4
     # via jupyter-server
-jupyterlab==4.6.6
+jupyterlab==4.7.0
     # via notebook
 jupyterlab-pygments==0.3.0
     # via nbconvert
-jupyterlab-server==2.28.1
+jupyterlab-server==2.29.0
     # via
     #   jupyterlab
     #   notebook
@@ -191,7 +191,7 @@ kiwisolver==1.5.1
     # via matplotlib
 lark==1.3.1
     # via rfc3987-syntax
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 markupsafe==3.0.4
     # via
@@ -211,7 +211,7 @@ mistune==3.4.0
     # via nbconvert
 nbclient==0.11.0
     # via nbconvert
-nbconvert==7.17.2
+nbconvert==7.18.0
     # via jupyter-server
 nbformat==5.11.1
     # via
@@ -220,12 +220,12 @@ nbformat==5.11.1
     #   nbconvert
 nest-asyncio2==1.7.4
     # via ipykernel
-notebook==7.6.5
+notebook==7.7.0
 notebook-shim==0.2.4
     # via
     #   jupyterlab
     #   notebook
-numpy==2.5.5
+numpy==2.6.0
     # via
     #   contourpy
     #   ipympl
@@ -249,7 +249,7 @@ packaging==26.4
     #   virtualenv
 pandocfilters==1.5.1
     # via nbconvert
-parso==0.8.7
+parso==0.8.8
     # via jedi
 pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
     # via ipython
@@ -257,7 +257,7 @@ pillow==13.0.0
     # via
     #   ipympl
     #   matplotlib
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via
     #   jupyter-core
     #   tox
@@ -266,7 +266,7 @@ pluggy==1.7.0
     # via
     #   pytest
     #   tox
-prometheus-client==0.26.0
+prometheus-client==0.27.0
     # via jupyter-server
 prompt-toolkit==3.0.53
     # via ipython
@@ -280,7 +280,7 @@ pure-eval==0.2.4
     # via stack-data
 pycparser==3.12 ; implementation_name != 'PyPy'
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   accessible-pygments
     #   furo
@@ -290,9 +290,9 @@ pygments==2.21.0
     #   pytest
     #   rich
     #   sphinx
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
-pyproject-api==1.12.6
+pyproject-api==1.14.2
     # via tox
 pytest==9.2.0
 python-dateutil==4.0.0
@@ -300,7 +300,7 @@ python-dateutil==4.0.0
     #   arrow
     #   jupyter-client
     #   matplotlib
-python-discovery==1.9.9
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
@@ -311,7 +311,7 @@ pywinpty==3.1.2 ; os_name == 'nt'
     #   jupyter-server
     #   jupyter-server-terminals
     #   terminado
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via jupyter-events
 pyzmq==27.3.0
     # via
@@ -341,11 +341,11 @@ rich==15.0.0
     # via smc-lammps
 roman-numerals==4.1.0
     # via sphinx
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
-ruff==0.17.6
+ruff==0.17.8
 scipy==1.18.1
     # via smc-lammps
 send2trash==2.2.0
@@ -354,7 +354,7 @@ six==1.17.0
     # via rfc3339-validator
 snowballstemmer==3.2.1
     # via sphinx
-soupsieve==4.1.4
+soupsieve==4.1.6
     # via beautifulsoup4
 sphinx==9.2.0
     # via
@@ -378,9 +378,9 @@ sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 stack-data==0.6.3
     # via ipython
-starlette==1.10.0
+starlette==1.11.2
     # via sphinx-autobuild
-terminado==0.18.1
+terminado==0.19.0
     # via
     #   jupyter-server
     #   jupyter-server-terminals
@@ -388,7 +388,7 @@ tinycss2==1.5.1
     # via bleach
 tomli-w==1.2.0
     # via tox
-tornado==6.6.1
+tornado==6.6.2
     # via
     #   ipykernel
     #   jupyter-client
@@ -396,10 +396,10 @@ tornado==6.6.1
     #   jupyterlab
     #   notebook
     #   terminado
-tox==4.67.19
+tox==4.71.1
     # via tox-uv-bare
-tox-uv==1.37.10
-tox-uv-bare==1.37.10
+tox-uv==1.40.1
+tox-uv-bare==1.40.1
     # via tox-uv
 traitlets==5.16.1
     # via
@@ -428,17 +428,17 @@ tzdata==2026.6
     #   python-dateutil
 uri-template==1.3.0
     # via jsonschema
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
-uv==0.13.12
+uv==0.14.0
     # via tox-uv
-uvicorn==0.55.0
+uvicorn==0.58.0
     # via sphinx-autobuild
-virtualenv==21.15.14
+virtualenv==21.19.0
     # via tox
 watchfiles==1.3.0
     # via sphinx-autobuild
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 webcolors==25.10.0
     # via jsonschema
